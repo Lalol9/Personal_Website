@@ -1,0 +1,38 @@
+aside {
+  background-color: var(--color-background-secondary);
+  max-width: 200px;
+  max-height: 500px;
+  padding: var(--spacing-lg);
+}
+
+ul {
+  list-style: none;
+}
+
+li {
+  padding: var(--spacing-2xs);
+  margin: var(--spacing-2xs);
+}
+
+li:hover {
+  background-color: var(--color-background-primary);
+  padding: var(--spacing-sm);
+  cursor: pointer;
+  border-radius: var(--radius-xs);
+}
+
+a {
+  text-decoration: none;
+  color: var(--color-text-secondary);
+  width: 100%;
+}
+
+.active-link,
+.active-link:hover {
+  color: var(--color-background-secondary);
+  background-color: var(--color-text-tertiary);
+  padding: var(--spacing-xs);
+  border-radius: var(--radius-xs);
+  /* cursor: none;                                                       Evil cursor trick >:3 */
+  cursor: default;
+}

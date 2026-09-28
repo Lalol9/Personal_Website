@@ -1,0 +1,42 @@
+@font-face {
+  font-family: "pressStart2p";
+  src: url("../assets/fonts/PressStart2p-Regular.ttf");
+}
+
+:root {
+  /* Spacing--------------------- */
+  --spacing-2xs: 0.25rem;
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 0.75rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+
+  /* Radius --------------------- */
+  --radius-xs: 0.5rem;
+  --radius-sm: 0.75rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.5rem;
+  --radius-xl: 2rem;
+
+  /* Letter Sizing */
+  --font-size-xs: 0.5rem;
+  --font-size-sm: 0.75rem;
+  --font-size-md: 1rem;
+  --font-size-lg: 1.5rem;
+  --font-size-xl: 2rem;
+
+  /* Typography ----------------- */
+  --font-primary: "pressStart2p", sans-serif;
+
+  /* Colors --------------------- */
+  --color-background-primary: black;
+  --color-background-secondary: crimson;
+  --color-background-tertiary: green;
+
+  --color-text-primary: azure;
+  --color-text-secondary: greenyellow;
+  --color-text-tertiary: black;
+
+  --color-hover: burlywood;
+}
