@@ -1,12 +1,12 @@
 aside {
-  background-color: var(--color-background-secondary);
-  max-width: 200px;
-  max-height: 500px;
-  padding: var(--spacing-lg);
+  max-width: 250px;
+  max-height: 300px;
 }
 
 ul {
   list-style: none;
+  display: flex;
+  flex-direction: column;
 }
 
 li {
@@ -14,25 +14,37 @@ li {
   margin: var(--spacing-2xs);
 }
 
+a {
+  text-decoration: none;
+  color: var(--color-background-primary);
+  width: 100%;
+}
+
 li:hover {
   background-color: var(--color-background-primary);
   padding: var(--spacing-sm);
   cursor: pointer;
   border-radius: var(--radius-xs);
+  color: var(--color-background-secondary);
 }
 
-a {
-  text-decoration: none;
-  color: var(--color-text-secondary);
-  width: 100%;
+li:hover a {
+  color: var(--color-background-secondary);
 }
 
 .active-link,
 .active-link:hover {
-  color: var(--color-background-secondary);
+  color: var(--color-text-secondary);
   background-color: var(--color-text-tertiary);
-  padding: var(--spacing-xs);
+  padding: var(--spacing-md) var(--spacing-xs);
   border-radius: var(--radius-xs);
   /* cursor: none;                                                       Evil cursor trick >:3 */
   cursor: default;
+  order: -1;
+}
+
+/* TODO Make the currently active webpage display on the top */
+
+.active-link:hover a {
+  color: var(--color-text-secondary);
 }

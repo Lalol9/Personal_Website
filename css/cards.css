@@ -1,0 +1,8 @@
+.card {
+  background-color: var(--color-background-secondary);
+  padding: var(--spacing-lg);
+}
+
+/* .main-card {
+  background-color: var(--color-background-secondary);
+} */
