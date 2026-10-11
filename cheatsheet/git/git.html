@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../../css/variables.css" />
+    <link rel="stylesheet" href="../../css/reset.css" />
+    <link rel="stylesheet" href="../../css/cards.css" />
+    <link rel="stylesheet" href="../../css/header.css" />
+    <link rel="stylesheet" href="../../css/sidebar.css" />
+    <link rel="stylesheet" href="../../css/style.css" />
+    <link rel="stylesheet" href="../../css/section.css" />
+    <title>Dennir's website!</title>
+  </head>
+  <body>
+    <!-- Header ----------------------------------------------------------- -->
+    <header>
+      <h1>TERMINAL AND GIT</h1>
+    </header>
+
+    <main>
+      <!-- Sidebar ----------------------------------------------------------- -->
+      <aside class="card">
+        <ul>
+          <li class="active-link">
+            <a class="active-link" href="../../index.html" disabled>Home</a>
+          </li>
+          <li class=""><a href="">Gallery</a></li>
+          <li class="">
+            <a href="../../cheatsheet.html">Cheatsheet</a>
+          </li>
+          <li class=""><a href="">Huh?</a></li>
+          <li class=""><a href="">Wha!?</a></li>
+        </ul>
+      </aside>
+
+      <!-- Main Card -------------------------------------------------------- -->
+      <div class="content-container">
+        <section class="card">
+          <h5 class="section__title">
+            -------------- Terminal Commands ----------------
+          </h5>
+          <br />
+          <dl class="section__items">
+            <dt>PWD</dt>
+            <dd>-Checks the full path of the working directory</dd>
+            <dt>DIR</dt>
+            <dd>-Lists the files and folders in the active directory</dd>
+            <dt>LS</dt>
+            <dd>-Same as DIR but for mac</dd>
+            <dt>CD</dt>
+            <dd>
+              <pre>
+- Lets you change the working directory.
+- The directory you want to change to must already exist in the
+  working directory.
+- You can use two full stops to refer to the parent directory.
+- Use "cd .." to change to the parent directory. The ~ symbol
+  represents your home directory.
+- Use "cd ~" to move directly to your home directory from
+  anywhere. you can use a direct path e.g "C:\folder\file" or a
+  relative path to a file or folder in the working directory e.g
+  "file" </pre
+              >
+            </dd>
+            <dt>MKDIR</dt>
+            <dd>
+              <pre>
+- Lets you create a new directory. 
+- Example "mkdir newdirectory" 
+  You can also create multiple directories at the same time. 
+- Example "mkdir folderone foldertwo folderthree" </pre
+              >
+            </dd>
+            <dt>NEW-ITEM</dt>
+            <dd>
+              <pre>
+- Lets you create new files e.g "new-item file.txt" 
+- You can create several files at the same time like this "new-item
+  itemOne itemTwo itemThree" </pre
+              >
+            </dd>
+            <dt>TOUCH</dt>
+            <dd>- Same as NEW-ITEM but for mac</dd>
+            <dt>START</dt>
+            <dd>
+              - Opens a file using the computers default application for that
+              filetype
+            </dd>
+            <dt>OPEN</dt>
+            <dd>- Same as START but for mac</dd>
+            <dt>GET-CONTENT</dt>
+            <dd>- Displays the contents of a file in the terminal.</dd>
+            <dt>CAT</dt>
+            <dd>- Same as above but for mac</dd>
+            <dt>ECHO</dt>
+            <dd>
+              <pre>
+- Can be used to write text to a file from the terminal. 
+  Syntax: "echo 'text you want to write' > fileToWriteTo.txt"
+- Use one > if you want to replace the contents of the file, use >> 
+  if you want to add text to the end of an existing file
+- If the file doesn't exist then a new file will be created. </pre
+              >
+            </dd>
+            <dt>CP</dt>
+            <dd>
+              <pre>
+- Creates a copy of a file or folder in another location.
+  Syntax: "cp filetocopy.txt otherFolder/whereTheFileGoes.txt"</pre
+              >
+            </dd>
+            <dt>MV</dt>
+            <dd>- Moves a file. same syntax as above.</dd>
+            <dt>RM</dt>
+            <dd>
+              <pre>
+- Deletes files.
+- Be careful with this one. Deleted files may be unrecoverable.</pre
+              >
+            </dd>
+            <dt>RMDIR</dt>
+            <dd>
+              - Is used to delete empty folders. Will not delete folders with
+              files in it.
+            </dd>
+            <dt>RM -R</dt>
+            <dd>- Deletes a folder and everything inside it</dd>
+            <dt>CLEAR</dt>
+            <dd>- Removes the previous outputs from the terminal window.</dd>
+            <dt>MAN</dt>
+            <dd>
+              - Opens the manual page for a command. Usefull for getting help
+              with commands
+            </dd>
+            <dt>HELP</dt>
+            <dd>- Displays information about built in commands.</dd>
+            <dt>SUDO</dt>
+            <dd>
+              - Allows you to run a command with administrator priviliges. Only
+              use when necessary.
+            </dd>
+          </dl>
+        </section>
+        <section class="card">
+          <h5 class="section__title">
+            ---------------- COMMAND FLAGS ------------------
+          </h5>
+          <br />
+          <p class="section__text">
+            A flag changes how a command behaves or the information it displays.
+            Example "dir -a"
+          </p>
+          <dl class="section__items">
+            <dt>-A</dt>
+            <dd>- Includes hidden files and folders</dd>
+            <dt>-L</dt>
+            <dd>
+              - Shows detailed information about spesific files and folders
+            </dd>
+            <dt>-R</dt>
+            <dd>- I dunno :P -</dd>
+            <dt>-M</dt>
+            <dd>- I dunno :P -</dd>
+            <dt>--HELP</dt>
+            <dd>- Displays information about the current command</dd>
+          </dl>
+        </section>
+        <section class="card">
+          <h5 class="section__title">
+            -------------- TERMINAL SHORTCUTS ---------------
+          </h5>
+          <dl class="section__items">
+            <dt>CTRL+C</dt>
+            <dd>- Stops the currently running command.</dd>
+            <dt>CTRL+L</dt>
+            <dd>- Clears the terminal screen.</dd>
+          </dl>
+        </section>
+        <section class="card">
+          <h5 class="section__title">
+            --------------------- GIT -----------------------
+          </h5>
+          <pre>
+                <p class="section__text">
+- MAKE SURE YOU ARE IN THE ROOT DIRECTORY!!
+
+- Initializing a git directory will create a hidden folder in 
+  the directory that contains all the old versions and changes.
+
+- You can create a file called .gitignore to tell git what files 
+  you don't want it to track.
+
+- In the window to the left you will see that the files in the 
+  initialized directory have a letter at the end of them.
+  
+    U - Untracked
+    A - Tracked
+    M - Modified
+
+- You must use git add to add files to staging area before you can commit them.
+
+- When committing files write short descriptive descriptions in 
+  present tense e.g "create project basic structure"
+                </p>
+              </pre>
+        </section>
+        <section class="card">
+          <h5 class="section__title">
+            ----------------- GIT COMMANDS ------------------
+          </h5>
+          <dl class="section__items">
+            <dt>GIT --VERSION</dt>
+            <dd>- Displays the current version of git.</dd>
+            <dt>GIT -V</dt>
+            <dd>- Does the same as the command above.</dd>
+            <dt>GIT CONFIG --GLOBAL --LIST</dt>
+            <dd>- Lists the details of the current user of git</dd>
+            <dt>GIT CONFIG --GLOBAL USER.NAME "YOUR NAME"</dt>
+            <dd>- Sets the name of the current user of git.</dd>
+            <dt>GIT CONFIG --GLOBAL USER.EMAIL "YOUR EMAIL"</dt>
+            <dd>- Sets the email of the current user of git.</dd>
+            <dt>GIT INIT</dt>
+            <dd>
+              - Initializes a new local repository in the current working
+              directory.
+            </dd>
+            <dt>GIT STATUS</dt>
+            <dd>- Check the current state of the local repo</dd>
+            <dt>GIT ADD</dt>
+            <dd>- Adds files to be tracked by git</dd>
+            <dt>GIT ADD .</dt>
+            <dd>
+              - Stages all changes in the current directory and subdirectories.
+            </dd>
+            <dt>GIT RM</dt>
+            <dd>- Removes files from getting tracked by git.</dd>
+            <dt>GIT RESTORE --STAGED</dt>
+            <dd>- Removes a file from the staging area without deleting it</dd>
+            <dt>GIT RESTORE --STAGED .</dt>
+            <dd>- Unstages all files in the staging area.</dd>
+            <dt>GIT COMMIT</dt>
+            <dd>
+              <pre>
+- Creates a new commit from the files currently in the staging
+  area. 
+- You will have to add a comment afterwards on a different terminal screen, 
+  not a great command to use, use the one below instead.</pre
+              >
+            </dd>
+            <dt>GIT COMMIT -M 'COMMENTGOESHERE'</dt>
+            <dd>
+              - Creates a new commit from the staged area. Lets you add a
+              comment at the end. Use this one!
+            </dd>
+            <dt>GIT LOG</dt>
+            <dd>- Shows repo history.</dd>
+            <dt>GIT LOG --ONELINE</dt>
+            <dd>- Shows detailed history.</dd>
+            <dt>GIT BRANCH</dt>
+            <dd>- List, Create or delete branches.</dd>
+            <dt>:Q</dt>
+            <dd>Quits out of menus in the terminal.</dd>
+          </dl>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

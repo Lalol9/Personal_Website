@@ -1,0 +1,19 @@
+.section__title {
+  font-weight: 100;
+  background-color: var(--color-background-primary);
+  color: var(--color-background-secondary);
+  padding: var(--spacing-sm) 0;
+  border-radius: var(--radius-md);
+}
+
+.section__items dd,
+.section__items dt {
+  font-size: var(--font-size-xs);
+  line-height: 1rem;
+}
+
+.section__items dd {
+  font-size: var(--font-size-xs);
+  font-weight: 100;
+  padding: 0 0 var(--spacing-sm) var(--spacing-xl);
+}

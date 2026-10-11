@@ -1,5 +1,7 @@
 aside {
-  max-width: 250px;
+  /* max-width: 250px; */
+  min-width: 250px;
+  max-width: 1fr;
   max-height: 300px;
 }
 
@@ -11,19 +13,25 @@ ul {
 
 li {
   padding: var(--spacing-2xs);
-  margin: var(--spacing-2xs);
-}
-
-a {
-  text-decoration: none;
-  color: var(--color-background-primary);
-  width: 100%;
 }
 
 li:hover {
   background-color: var(--color-background-primary);
-  padding: var(--spacing-sm);
-  cursor: pointer;
+  border-radius: var(--radius-xs);
+  color: var(--color-background-secondary);
+}
+
+a {
+  padding: var(--spacing-xs) 0.5rem;
+  text-decoration: none;
+  color: var(--color-background-primary);
+  display: block;
+}
+
+a:hover {
+  /* background-color: var(--color-background-primary); */
+  /* padding: var(--spacing-sm); */
+  /* cursor: pointer; */
   border-radius: var(--radius-xs);
   color: var(--color-background-secondary);
 }
@@ -35,15 +43,13 @@ li:hover a {
 .active-link,
 .active-link:hover {
   color: var(--color-text-secondary);
-  background-color: var(--color-text-tertiary);
-  padding: var(--spacing-md) var(--spacing-xs);
-  border-radius: var(--radius-xs);
+  /* background-color: var(--color-text-tertiary); */
+  /* padding: var(--spacing-md) var(--spacing-xs); */
+  /* border-radius: var(--radius-xs); */
   /* cursor: none;                                                       Evil cursor trick >:3 */
-  cursor: default;
-  order: -1;
+  /* cursor: default; */
+  /* order: -1; */
 }
-
-/* TODO Make the currently active webpage display on the top */
 
 .active-link:hover a {
   color: var(--color-text-secondary);

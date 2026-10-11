@@ -9,6 +9,7 @@
     <link rel="stylesheet" href="css/header.css" />
     <link rel="stylesheet" href="css/sidebar.css" />
     <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/section.css" />
     <title>Cheatsheet</title>
   </head>
   <body>
@@ -34,14 +35,26 @@
       </aside>
 
       <!-- Main Card -------------------------------------------------------- -->
-      <div class="main-card card">
-        <h2>What Knowledge Do You Seek?</h2>
-        <ul>
-          <li><a href="">HTML</a></li>
-          <li><a href="">CSS</a></li>
-          <li><a href="">GIT</a></li>
-          <li><a href=""></a></li>
-        </ul>
+      <div class="content-container">
+        <div class="main-card card">
+          <h2 class="card__title">What is this?</h2>
+          <p class="card__text">
+            I made this 'webpage' as a way to practice the stuff I've learned so
+            far while studying fullstack development, to write down the
+            solutions to problems I have had in the past, and to just generally
+            document cool stuff I find.
+          </p>
+        </div>
+        <!-- Links to other pages -->
+        <div class="card">
+          <h3 class="card__title">What Knowledge Do You Seek?</h3>
+          <ul>
+            <li><a href="cheatsheet\html\mainpage.html">HTML</a></li>
+            <li><a href="">CSS</a></li>
+            <li><a href="cheatsheet/git/git.html">GIT</a></li>
+            <li><a href=""></a></li>
+          </ul>
+        </div>
       </div>
     </main>
   </body>
