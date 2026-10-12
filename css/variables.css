@@ -46,3 +46,7 @@
 
   --color-hover: burlywood;
 }
+
+body {
+  font-family: var(--font-primary);
+}
