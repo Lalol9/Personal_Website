@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../../css/variables.css" />
+    <link rel="stylesheet" href="../../css/reset.css" />
+    <link rel="stylesheet" href="../../css/cards.css" />
+    <link rel="stylesheet" href="../../css/header.css" />
+    <link rel="stylesheet" href="../../css/sidebar.css" />
+    <link rel="stylesheet" href="../../css/style.css" />
+    <link rel="stylesheet" href="../../css/section.css" />
+    <title>Cheatsheet | CSS | Flexbox</title>
+  </head>
+  <body>
+    <!-- Header ----------------------------------------------------------- -->
+    <header>
+      <h1>Flexbox</h1>
+    </header>
+
+    <main>
+      <!-- Sidebar ----------------------------------------------------------- -->
+      <aside class="card">
+        <ul>
+          <li class="">
+            <a class="" href="../../index.html" disabled>Home</a>
+          </li>
+          <li class=""><a href="">Gallery</a></li>
+          <li class="active-link">
+            <a class="active-link" href="../../cheatsheet.html">Cheatsheet</a>
+          </li>
+          <li class=""><a href="">Huh?</a></li>
+          <li class=""><a href="">Wha!?</a></li>
+        </ul>
+      </aside>
+
+      <!-- Main Card -------------------------------------------------------- -->
+      <div class="content-container">
+        <section class="card">
+          <h5 class="section__title">
+            ------------------- FLEXBOX --------------------
+          </h5>
+          <br />
+          <p class="section__content">
+            /* Flexbox is a layout system built around a parent-child
+            relationship. The parent element is called the flex container, and
+            its direct children are called flex items. Once a container is set
+            to flex, its items can be aligned, spaced, and ordered along a
+            single axis (either row or column) with simple, predictable rules.
+            */
+          </p>
+        </section>
+
+        <section class="card">
+          <h5 class="section__title">
+            ---------------- FLEX CONTAINER ----------------
+          </h5>
+          <br />
+          <p class="section__content">These properties are for the parent</p>
+          <dl class="section__items">
+            <dt>display: flex;</dt>
+            <dd>turns the element into a flex container</dd>
+            <dt>flex-direction: ;</dt>
+            <dd>
+              specifies the direction of the main axis, usually either row or
+              column. You can set it to row-reverse or collumn-reverse to
+              reverse the item flow in the flex container.
+            </dd>
+            <dt>flex-wrap: 1;</dt>
+            <dd>
+              whether items wrap onto multiple lines in case there isn't enough
+              space
+            </dd>
+            <dt>justify-content: ;</dt>
+            <dd>
+              Decides how items is aligned along the main axis. Usual values
+              are: center, space-evenly, space-between, space-around
+            </dd>
+            <dt>align-items: ;</dt>
+            <dd>
+              alignment of items along the cross axis. Usually used to center
+              items in the flex container. Usual values are: center,
+            </dd>
+            <dt>align-content: ;</dt>
+            <dd>Alignment of multiple lines; only applies when items wrap</dd>
+            <dt>gap: ;</dt>
+            <dd>Sets the space between flex items.</dd>
+            <dt>display: flex;</dt>
+            <dd>turns the element into a flex container</dd>
+          </dl>
+        </section>
+
+        <section class="card">
+          <h5 class="section__title">
+            ---------------- FLEX ITEMS ----------------
+          </h5>
+          <br />
+          <p class="section__content">
+            These properties are only for the children of the flex container.
+          </p>
+          <dl class="section__items">
+            <dt>order: ;</dt>
+            <dd>
+              Sets the order an item appears in regardless of it's position in
+              the html. Can be used to make an item appear in a specific spot on
+              the page
+            </dd>
+            <dt>flex-basis: ;</dt>
+            <dd>
+              the initial size of an item before growing or shrinking. Can be
+              set as a percentage
+            </dd>
+            <dt>flex-grow: ;</dt>
+            <dd>
+              Whether an item grows to fill extra space available to it. Use a 1
+              to set it to yes xp
+            </dd>
+            <dt>flex-shrink: ;</dt>
+            <dd>
+              Whether an item shrinks when space is limited. Use a 1 to set it
+              to yes xp
+            </dd>
+            <dt>align-self: ;</dt>
+            <dd>
+              Overrides align-items property on the parent for the item it is
+              in. Usual values are: flex-start, flex-end, center.
+            </dd>
+            <dt>flex: ;</dt>
+            <dd>
+              Shorthand property for flex-grow, flex-shrink, and flex-basis. I
+              havent used this one before but I imagine it would look like this
+              when in use "flex: 1, 1, 1;"
+            </dd>
+          </dl>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

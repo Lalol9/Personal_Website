@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../../css/variables.css" />
+    <link rel="stylesheet" href="../../css/reset.css" />
+    <link rel="stylesheet" href="../../css/cards.css" />
+    <link rel="stylesheet" href="../../css/header.css" />
+    <link rel="stylesheet" href="../../css/sidebar.css" />
+    <link rel="stylesheet" href="../../css/style.css" />
+    <link rel="stylesheet" href="../../css/section.css" />
+    <title>Cheatsheet | CSS | Grid</title>
+  </head>
+  <body>
+    <!-- Header ----------------------------------------------------------- -->
+    <header>
+      <h1>Flexbox</h1>
+    </header>
+
+    <main>
+      <!-- Sidebar ----------------------------------------------------------- -->
+      <aside class="card">
+        <ul>
+          <li class="">
+            <a class="" href="../../index.html" disabled>Home</a>
+          </li>
+          <li class=""><a href="">Gallery</a></li>
+          <li class="active-link">
+            <a class="active-link" href="../../cheatsheet.html">Cheatsheet</a>
+          </li>
+          <li class=""><a href="">Huh?</a></li>
+          <li class=""><a href="">Wha!?</a></li>
+        </ul>
+      </aside>
+
+      <!-- Main Card -------------------------------------------------------- -->
+      <div class="content-container">
+        <section class="card">
+          <h5 class="section__title">
+            ------------------- GRID --------------------
+          </h5>
+          <p class="section__content">
+                <p>
+                To implement the grid layout first step is to assign "display: grid;" to the grid container <br>
+                <br>
+                Then use "grid-template-columns" to specify the number and width of columns in a grid system. <br>
+                grid-template-columns: 1stcolumn 2column 3column 4column etc <br>
+                <br>
+                You can use the repeat() function if the rows and columns are identical in size to avoid having to repeat typing the size of each column individualy <br>
+                like this: <br>
+                grid-template-columns: repeat(number-of-times-to-repeat, size); <br>
+                <br>
+                You can create normal columns before or after the repeating columns.<br>
+                Like this: <br>
+                grid-template-columns: 100px 100px repeat(2, minmax(50px, 100px)); <br>
+                <br>
+                You can use the minmax() function to keep the size of the grid squares in a certain window <br>
+                Like this: <br>
+                grid-template-columns: minmax(50px, 200px); <br>
+                <br>
+                The size of the grid squares will scale with the available spaceon the page, eg if you decrease the page width the boxes will get narrower <br>
+                <br>
+                If there are too many items for the number of columns then the items will wrap to the next line and the height will be set to the content <br>
+                <br>
+                Then use "grid-template-rows"  to specify the number of rows and the width of rows. <br>
+                grid-template-rows: 200px 200px repeat(2, 50px);
+                </p>
+          </p>
+        </section>
+
+        <section class="card">
+          <h5 class="section__title">
+            ---------------- FLEX CONTAINER ----------------
+          </h5>
+          <p class="section__content">These properties are for the parent</p>
+          <dl class="section__items">
+            <dt>display: flex;</dt>
+            <dd>turns the element into a flex container</dd>
+            <dt>flex-direction: ;</dt>
+            <dd>
+              specifies the direction of the main axis, usually either row or
+              column. You can set it to row-reverse or collumn-reverse to
+              reverse the item flow in the flex container.
+            </dd>
+            <dt>flex-wrap: 1;</dt>
+            <dd>
+              whether items wrap onto multiple lines in case there isn't enough
+              space
+            </dd>
+            <dt>justify-content: ;</dt>
+            <dd>
+              Decides how items is aligned along the main axis. Usual values
+              are: center, space-evenly, space-between, space-around
+            </dd>
+            <dt>align-items: ;</dt>
+            <dd>
+              alignment of items along the cross axis. Usually used to center
+              items in the flex container. Usual values are: center,
+            </dd>
+            <dt>align-content: ;</dt>
+            <dd>Alignment of multiple lines; only applies when items wrap</dd>
+            <dt>gap: ;</dt>
+            <dd>Sets the space between flex items.</dd>
+            <dt>display: flex;</dt>
+            <dd>turns the element into a flex container</dd>
+          </dl>
+        </section>
+
+        <section class="card">
+          <h5 class="section__title">
+            ---------------- GRID CONTAINER ----------------
+          </h5>
+          <p class="section__content">These properties are for the parent</p>
+          <dl class="section__items">
+            <dt>display: grid;</dt>
+            <dd>turns the element into a grid container</dd>
+            <dt>grid-template-columns: ;</dt>
+            <dd>
+              Specifies the width of each column. Each width you specify adds a new column.
+            </dd>
+            <dt>grid-template-rows: ;</dt>
+            <dd>
+              Specifies the height of each row. Each row height you specify adds a new row.
+            </dd>
+            <dt>gap: ;</dt>
+            <dd>
+              Specifies the gap between grid items. Supports separate width and height spacing.
+            </dd>
+            <dt>column-gap: ;</dt>
+            <dd>
+              Specifies the gap only for the column.
+            </dd>
+            <dt>justify-content: ;</dt>
+            <dd>is used to align columns and rows(tracks) in the containter</dd>
+            <dt>align-content: ;</dt>
+            <dd>is used to align columns and rows(tracks) in the containter</dd>
+            <dt>justify-items</dt>
+            <dd>Is used to align the content in a grid cell.</dd>
+            <dt>align-items</dt>
+            <dd>Is used to align the content in a grid cell.</dd>
+            <dt>display: flex;</dt>
+            <dd>turns the element into a flex container</dd>
+          </dl>
+        </section>
+
+        <section class="card">
+          <h5 class="section__title">
+            ---------------- GRID ITEMS ----------------
+          </h5>
+          <p class="section__content">
+            These properties are only for the children of the grid container.
+          </p>
+          <dl class="section__items">
+            <dt>grid-column-start: ;</dt>
+            <dd>
+              Defines the starting point for an item within columns
+            </dd>
+            <dt>grid-column-end: ;</dt>
+            <dd>
+              Defines the end point for an item within columns
+            </dd>
+            <dt>grid-column: ;</dt>
+            <dd>
+              Shorthand property for both defining the start and end point of an item within grid columns. <br> The syntax is: "grid-column: 2/5;" <br> 2 is the start and 5 is the end.
+            </dd>
+            <dt>grid-row-start: ;</dt>
+            <dd>
+              Defines the starting point of an item in a row
+            </dd>
+            <dt>grid-row-end: ;</dt>
+            <dd>
+              Defines the end point of an item in a row
+            </dd>
+            <dt>grid-row</dt>
+            <dd>
+                Defines both the start and end point of an item on a grid. <br> The syntax is: "grid-row: 2/5;" <br> 2 is the start and 5 is the end.
+            </dd>
+            <dt>span</dt>
+            <dd>
+                Allows the item to span over several blocks on the grid without a specified endpoint.
+                Specifies the starting block and how far the item should span. <br>
+                The syntax for span is: <br>
+                <br>
+                grid-column: 1/span3; <br>
+                Starts at column 1 and spans for 3 columns. <br>
+                <br>
+                grid-row: 1/span5; <br>
+                Starts at row 1 and spans for 5 rows.
+            </dd>
+            <dt>justify-self</dt>
+            <dd>You can use justify-self and align-self to control the position of the item in the grid block.
+                This overrides the properties of the parent</dd>
+            <dt>align-self</dt>
+            <dd>You can use justify-self and align-self to control the position of the item in the grid block.
+                This overrides the properties of the parent </dd>
+          </dl>
+        </section>
+
+                <section class="card">
+          <h5 class="section__title">
+            ---------------- FR UNIT ----------------
+          </h5>
+          <p class="section__content">
+            The "fr" unit distributes the available space in the grid container proportionally between columns and rows. <br>
+            fr stands for fraction. <br>
+            <br>
+            ONLY FOR GRIDS!!!!!<br>
+            <br>
+                Syntax goes like this <br>
+                <br>
+                grid-template-column: 1fr 1fr 1fr 1fr; <br>
+                <br>
+                grid-template-rows: repeat(3, 1fr) <br>
+                <br>
+            You can use fr to set the gap between the items in a grid <br>
+            Like this: <br>
+            gap: 1fr 2fr; <br>
+            assigns 1 fraction of the space in the column and 2 fractions of the space in the row to the items in the grid <br>
+            Allows you to make a grid with scalable gaps. <br>
+            <br>
+            keep in mind: <br>
+            grid-template-column: 1fr 1fr 1fr 1fr; <br>
+            4 parts where 1 part is a quarter of the space available <br>
+            <br>
+            grid-template-column: 1fr 1fr 1fr 1fr 1fr 1fr; <br> 
+            6 parts where 1 part is one sixth of the space available <br>
+          </p>
+          <dl class="section__items">
+            <dt>grid-column-start: ;</dt>
+            <dd>
+              Defines the starting point for an item within columns
+            </dd>
+          </dl>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

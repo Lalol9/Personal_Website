@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../../css/variables.css" />
+    <link rel="stylesheet" href="../../css/reset.css" />
+    <link rel="stylesheet" href="../../css/cards.css" />
+    <link rel="stylesheet" href="../../css/header.css" />
+    <link rel="stylesheet" href="../../css/sidebar.css" />
+    <link rel="stylesheet" href="../../css/style.css" />
+    <link rel="stylesheet" href="../../css/section.css" />
+    <title>Cheatsheet | CSS | Flexbox</title>
+  </head>
+  <body>
+    <!-- Header ----------------------------------------------------------- -->
+    <header>
+      <h1>Flexbox</h1>
+    </header>
+
+    <main>
+      <!-- Sidebar ----------------------------------------------------------- -->
+      <aside class="card">
+        <ul>
+          <li class="">
+            <a class="" href="../../index.html" disabled>Home</a>
+          </li>
+          <li class=""><a href="">Gallery</a></li>
+          <li class="active-link">
+            <a class="active-link" href="../../cheatsheet.html">Cheatsheet</a>
+          </li>
+          <li class=""><a href="">Huh?</a></li>
+          <li class=""><a href="">Wha!?</a></li>
+        </ul>
+      </aside>
+
+      <!-- Main Card -------------------------------------------------------- -->
+      <div class="content-container">
+        <section class="card">
+          <h5 class="section__title">
+            ----------------- CSS Comments -----------------
+          </h5>
+          <p class="section__content">
+            A CSS comment uses /* */ to annotate the start and end of a comment.
+            /* This is what a CSS comment looks like */
+          </p>
+        </section>
+
+        <section class="card">
+          <h5 class="section__title">
+            ----------------- SELECTORS ------------------
+          </h5>
+          <p class="section__content">
+            ID is used to style single non repeating elements. ID selectors
+            always starts with a hashtag # <br />
+            #paragraphOne { <br />
+            color: palevioletred; <br />
+            } <br />
+            <br />
+            Class names is the preffered method for adding styles to elements
+            <br />
+            Class tags use a . before the name of the class <br />
+            .paragraphthree { <br />
+            color: aqua; <br />
+            } <br />
+
+            Universal selector (*) Targets all the elements on a page. <br />
+            Should idealy only be used for resetting the browser style. <br />
+            * { <br />
+            background-color: green; <br />
+            color: burlywood; <br />
+            } <br />
+          </p>
+        </section>
+
+        <section class="card">
+          <h5 class="section__title">
+            ------------- SPECIFICITY HIERARCHY ------------
+          </h5>
+          <p class="section__content">
+            The specificity hierarchy goes like this: <br />
+            ID - Highest Priority <br />
+            Class - Second highest priority <br />
+            Tag - Third highest priority <br />
+            Universal tag (*) - Fourth in the chain, lowest priority <br />
+          </p>
+        </section>
+
+        <section class="card">
+          <h5 class="section__title">
+            ------------------- GROUPING -------------------
+          </h5>
+          <p class="section__content">
+            You can group several elements together using a comma (,) and then
+            writing the next selector bellow. <br />
+            Like this: <br />
+            p, <br />
+            h1, <br />
+            h2, <br />
+            h3 {}
+          </p>
+        </section>
+        <section class="card">
+          <h5 class="section__title">
+            ----------------- SPECIFICITY HIERARCHY ------------------
+          </h5>
+          <p class="section__content">
+            A CSS comment uses /* */ to annotate the start and end of a comment.
+            <br />
+            /* This is what a CSS comment looks like */
+          </p>
+        </section>
+        <section class="card">
+          <h5 class="section__title">
+            ----------------- Random Stuff ------------------
+          </h5>
+          <p class="section__content">
+            You can use "text-align: center;" to center text on a page.
+            <br />
+            You can use "text-decoration: none;" to remove the line beneath
+            links.
+          </p>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>
