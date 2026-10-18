@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../../css/variables.css" />
+    <link rel="stylesheet" href="../../css/reset.css" />
+    <link rel="stylesheet" href="../../css/cards.css" />
+    <link rel="stylesheet" href="../../css/header.css" />
+    <link rel="stylesheet" href="../../css/sidebar.css" />
+    <link rel="stylesheet" href="../../css/style.css" />
+    <link rel="stylesheet" href="../../css/section.css" />
+    <title>Cheatsheet | JS | Intro</title>
+  </head>
+  <body>
+    <!-- Header ----------------------------------------------------------- -->
+    <header>
+      <h1>Introduction to JavaScript</h1>
+    </header>
+
+    <main>
+      <!-- Sidebar ----------------------------------------------------------- -->
+      <aside class="card">
+        <ul>
+          <li class="">
+            <a class="" href="../../index.html" disabled>Home</a>
+          </li>
+          <li class=""><a href="">Gallery</a></li>
+          <li class="active-link">
+            <a class="active-link" href="../../cheatsheet.html">Cheatsheet</a>
+          </li>
+          <li class=""><a href="">Huh?</a></li>
+          <li class=""><a href="">Wha!?</a></li>
+        </ul>
+      </aside>
+
+      <!-- Main Card -------------------------------------------------------- -->
+      <div class="content-container">
+        <section class="card">
+          <h5 class="section__title">
+            ------------------- Intro --------------------
+          </h5>
+          <br />
+          <p class="section__content">
+            JavaScript files go in a folder called js <br />
+            <br />
+            JavaScript files are usually called one of these names: <br />
+            - Script.js <br />
+            - App.js <br />
+            - Main.js <br />
+            <br />
+            a javascript runtime environment is the environment where javascript
+            code runs.
+          </p>
+          <dl class="section__items">
+            <dt>- Browser</dt>
+            <dd>
+              Provides an environment for running javascript on the user's
+              device.
+            </dd>
+            <dt>- Node.js</dt>
+            <dd>
+              Provides an environment for running javascript outside the
+              browser, such as on a server.
+            </dd>
+          </dl>
+
+          <dl class="section__items">
+            <dt>Running js on the client side:</dt>
+            <dd>
+              Handles user interactions. <br />
+              Updates the page dynamically. <br />
+              Validates and processes user input. <br />
+              Communicates with servers to retrieve or send data.
+            </dd>
+            <dt>Running js on a server:</dt>
+            <dd>
+              Processes requests from clients. <br />
+              Handles application logic. <br />
+              Communicates with databases and other services. <br />
+              Sends data or generated responses back to the client.
+            </dd>
+          </dl>
+          <br />
+          <p class="section__content">
+            JavaScript is fairly common for back end applications.
+          </p>
+        </section>
+
+        <section class="card">
+          <h5 class="section__title">
+            ------------ Single Threaded Nature ------------
+          </h5>
+          <br />
+          <p class="section__content">
+            topic with description and a descriptive list
+          </p>
+          <dl class="section__items">
+            <dt>
+              Java script is single threaded meaning that it only processes one
+              piece of code at a time.
+            </dt>
+            <dd>
+              Javascript uses a single call stack to execute order. <br />
+              Code runs in order, one operation after another. <br />
+              Runtime environments such as browsers provide asynchronous
+              features that allow javascript to handle tasks such as timers and
+              network requests without waiting for them to finish.
+            </dd>
+          </dl>
+          <br />
+          <p class="section__content">
+            synchronous - handles tasks one at a time. <br />
+            asynchronous - handles several tasks at a time.
+          </p>
+        </section>
+
+        <section class="card">
+          <h5 class="section__title">
+            ----------------- The Script Tag ---------------
+          </h5>
+          <br />
+          <p class="section__content">
+            The &lt;script&gt; tag is used to include javaScript in an html
+            document. <br />
+            JavaScript placed inside the &lt;script&gt; tag is executed by the
+            browser when the page loads. <br />
+            The script tag is placed in the head of the html document. <br />
+            <br />
+            Loading scripts from external js files is called the "block way"
+            <br />
+            It is called that because it "blocks" the browser from reading the
+            rest of the html document before the js script is loaded. <br />
+            This could cause some problems: <br />
+            It is loaded immediately so it will interrupt the loading of the
+            html document. <br />
+            E.g the script could be loaded before the button that is supposed to
+            trigger it to run. <br />
+            <br />
+            <strong>----------------- IMPORTANT!! ----------------</strong>
+            <br />
+            In order to change this behaviour you can add async OR defer to the
+            script tag. <br />
+            Like this: <br />
+            &lt;script src="./app.js" defer&gt;&lt;/script&gt; <br />
+            <br />
+            Defer is preferred since it waits for all the html code to be read
+            completely before the script is run. <br />
+            Async makes the script load and run while the html code is being
+            read and run. <br />
+          </p>
+        </section>
+
+        <section class="card">
+          <h5 class="section__title">
+            ------------- The console.log Tag---------------
+          </h5>
+          <br />
+          <p class="section__content">
+            Displays information in the terminal on the inspect element thingy
+            in the browser. <br />
+            The syntax is: <br />
+            <br />
+            &lt;script&gt; <br />
+            console.log("Hello World"); <br />
+            &lt;/script&gt; <br />
+            <br />
+            This displays the message "Hello world" in the terminal.
+          </p>
+        </section>
+
+        <section class="card">
+          <h5 class="section__title">
+            ----- Best Practices for Loading .js files -----
+          </h5>
+          <br />
+          <p class="section__content">
+            For external js files use one of these two approaches:
+          </p>
+          <dl class="section__items">
+            <dt>- Put the js code in the &lt;head&gt; with defer.</dt>
+            <dd>Prevents the script from blocking HTML parsing. <br /></dd>
+            <dt>Put the js code at the end of the the &lt;body&gt; element.</dt>
+            <dd>
+              The html is then parsed before the script is loaded and executed
+              Like this:
+            </dd>
+          </dl>
+          <p class="section__content"> <pre> <code>
+            &lt;body&gt; <br />
+                &lt;header&gt;&lt;/header&gt; <br />
+                &lt;main&gt;&lt;/main&gt; <br />
+                &lt;footer&gt;&lt;/footer&gt; <br />
+                &lt;script&gt; Code goes here &lt;/script&gt; <br />
+            &lt;/body&gt; <br /> </pre> </code>
+          </p>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

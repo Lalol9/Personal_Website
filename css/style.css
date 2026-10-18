@@ -41,6 +41,5 @@ figure {
 }
 
 p {
-  margin-bottom: var(--spacing-md);
   font-size: var(--font-size-xs);
 }
