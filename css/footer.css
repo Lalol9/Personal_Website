@@ -1,0 +1,18 @@
+footer {
+  background-color: var(--color-background-primary);
+  width: 100%;
+  padding: var(--spacing-2xl);
+}
+
+.footer__heading {
+  color: var(--color-text-primary);
+  text-align: center;
+  font-size: var(--font-size-3xl);
+}
+
+.footer__text {
+  color: var(--color-text-primary);
+  text-align: center;
+  font-size: var(--font-size-md);
+  padding: var(--spacing-sm);
+}

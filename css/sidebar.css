@@ -9,9 +9,12 @@ ul {
   list-style: none;
   display: flex;
   flex-direction: column;
+  gap: var(--spacing-2xs);
 }
 
 li {
+  background-color: var(--color-background-tertiary);
+  border-radius: var(--radius-2xs);
   padding: var(--spacing-2xs);
 }
 
