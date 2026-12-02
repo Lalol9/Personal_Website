@@ -1,8 +1,3 @@
-@font-face {
-  font-family: "pressStart2p";
-  src: url("../assets/fonts/PressStart2p-Regular.ttf");
-}
-
 :root {
   /* Spacing--------------------- */
   --spacing-2xs: 0.25rem;
@@ -45,8 +40,4 @@
   --color-text-tertiary: black;
 
   --color-hover: burlywood;
-}
-
-body {
-  font-family: var(--font-primary);
 }

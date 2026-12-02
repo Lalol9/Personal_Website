@@ -1,7 +1,13 @@
+@font-face {
+  font-family: Quantico;
+  src: url(../assets/fonts/Quantico-Regular.ttf);
+}
+
 *,
 *::before,
 *::after {
   padding: 0;
   margin: 0;
   box-sizing: border-box;
+  font-family: Quantico, verdana, sans-serif;
 }
