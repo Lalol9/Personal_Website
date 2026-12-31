@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../../css/variables.css" />
+    <link rel="stylesheet" href="../../css/reset.css" />
+    <link rel="stylesheet" href="../../css/cards.css" />
+    <link rel="stylesheet" href="../../css/header.css" />
+    <link rel="stylesheet" href="../../css/sidebar.css" />
+    <link rel="stylesheet" href="../../css/style.css" />
+    <link rel="stylesheet" href="../../css/section.css" />
+    <title>HTML Elements</title>
+  </head>
+  <body>
+    <header>
+      <h1>HTML</h1>
+    </header>
+
+    <main>
+      <!-- Sidebar ----------------------------------------------------------- -->
+      <aside class="card">
+        <ul>
+          <li class="">
+            <a class="" href="../../cheatsheet.html">Cheatsheet</a>
+          </li>
+          <li class="active-link">
+            <a class="active-link" href="mainpage.html">HTML</a>
+          </li>
+          <li class=""><a href="">CSS</a></li>
+          <li class="">
+            <a href="../git/git.html">GIT</a>
+          </li>
+          <li class=""><a href="">Wha!?</a></li>
+        </ul>
+      </aside>
+
+      <!-- List of topics ---------------------------------------------------- -->
+      <div class="content-container">
+        <section class="card">
+          <h3>HTML Elements</h3>
+          <p>
+            This is a list of some of the most commonly used elements in HTML:
+          </p>
+          <dl class="section__items">
+            <dt>H1</dt>
+            <dd>
+              The h1 element is used for headings. The number after the h
+              represents the size of the heading that will be created. <br />
+              Each page should onle have ONE h1 element. You can have as many as
+              you want of the other sizes tho.
+            </dd>
+            <dt>NAV</dt>
+            <dd>
+              The nav element defines a navigation menu or list. It is used as a
+              container for links so that screen readers can understand that
+              what is inside is a list of links to other pages
+            </dd>
+            <dt>DIV</dt>
+            <dd>
+              A div element is commonly used for setting up the layout of a
+              webpage. These often get used instead of other elements like the
+              nav element. <br />
+              This isn't great for people using screen readers. It also makes
+              the code harder to read.
+            </dd>
+            <dt>OL</dt>
+            <dd>
+              The OL element is used for making Ordered Lists. OL stands for
+              ordered list. The list items go inside of this element. <br />
+              Use this for lists where the order matters.
+            </dd>
+            <dt>UL</dt>
+            <dd>
+              The UL element is used for making an Unordered List. Use this for
+              lists where the order of the items doesn't matter
+            </dd>
+            <dt>LI</dt>
+            <dd>
+              The LI element is used to add items to a list. LI stands for List
+              Item. This element is compatible with ordered and unordered lists
+              but not with descriptive lists.
+            </dd>
+            <dt>DL</dt>
+            <dd>
+              The DL element is used to make a list where each item has a
+              description as well. DL stands for Description List. <br />
+              This list is a DL.
+            </dd>
+            <dt>DT</dt>
+            <dd>
+              The dt element is used for adding an item to a descriptive list
+              and to define the name of the item. Place this inside the DT
+              element.
+            </dd>
+            <dt>DD</dt>
+            <dd>
+              The dd element is used for addign a description to a description
+              list item. The dd element will attach itself to the DT element
+              before it.
+            </dd>
+            <dt>SCRIPT</dt>
+            <dd>
+              The script element is used for adding JS code snippets to a
+              website. <br />
+              It is best practice to use the src attribute to link it to a
+              JavaScript file and to place it at the bottom of the element so it
+              is loaded after everything else on the page.
+            </dd>
+            <dt>IMG</dt>
+            <dd>
+              The img element is used to add images to a webpage. The src
+              attribute links to the image to display. The alt attribute defines
+              the text to display in place of the image if the image can't be
+              loaded. The alt attribute is important for people that use screen
+              readers so it should always have a short and concise description.
+            </dd>
+            <dt>ABBR</dt>
+            <dd>
+              The abbr element is used to create a abbreviation that will show
+              it's full name when users hover their cursor over it. Like
+              <abbr
+                title="AAAAAAAAAAAAAAAAABBABABAWAWAAWAWAWAWAWAWAWAWAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                >this!</abbr
+              >
+            </dd>
+            <dt>BR</dt>
+            <dd>
+              The br tag defines a break in a block of text. It pushes the
+              following text to the next line.
+            </dd>
+            <dt>ADDRESS</dt>
+            <dd>
+              The address element is used to contain contact information or
+              addresses for the author/owner of a document or article. The text
+              inside is usually rendered in italic
+            </dd>
+            <dt>ASIDE</dt>
+            <dd>
+              The aside tag defines some content aside from the content it is
+              placed in. It is commonly used for sidebars on webpages.
+            </dd>
+            <dt>AUDIO</dt>
+            <dd>
+              The audio element is used to embed sound in a document. It has
+              attributes that allow yo uto add controls/loop the audio/autoplay
+              the audio (Dont do this!!) and more
+            </dd>
+            <dt>VIDEO</dt>
+            <dd>
+              The video element is used to embed video content on a html page.
+              It has several usefull attributes such as: autoplay, controls,
+              loop, muted, poster, preload, height/width, and more
+            </dd>
+            <dt>B</dt>
+            <dd>
+              The b element is used to make the text inside it bold.
+              <b>Like this!</b>
+            </dd>
+            <dt>BUTTON</dt>
+            <dd>The button element is used to add buttons to webpages.</dd>
+            <dt>CODE</dt>
+            <dd>
+              The code element is used to display code on a html document. You
+              might have to use the PRE element as well to maintain the
+              formating of the displayed code.
+            </dd>
+            <dt>PRE</dt>
+            <dd>
+              The pre element preserves the formating of the text placed inside
+              of it.
+            </dd>
+            <dt>DEL</dt>
+            <dd>
+              The del element is used to define text that is "deleted" from a
+              text block. Usually the deleted text is displayed with a line
+              through it, like <del>THIS!</del>
+            </dd>
+            <dt>EM</dt>
+            <dd>
+              The em element is used to add emphasis to text. The text will
+              usually be displayed in italic and screen readers will read the
+              text with an emphasis.
+            </dd>
+            <dt>FIELDSET</dt>
+            <dd>
+              A fieldset element is used to group related elements together in a
+              form. It will draw a box around the elements inside of it. You can
+              use the legend element to add a title to it
+            </dd>
+            <dt>LEGEND</dt>
+            <dd>
+              The legent element is used to add a title to a fieldset. It is
+              placed inside of the fieldset that it titles.
+            </dd>
+            <dt>FORM</dt>
+            <dd>
+              The form element establishes that the elements inside of it are
+              part of a form.
+            </dd>
+            <dt>INPUT</dt>
+            <dd>
+              The input element defines some type of input that a user can input
+              data into. There are several specialized types such as: text, tel,
+              email, number, and several others
+            </dd>
+            <dt>TEXTAREA</dt>
+            <dd>
+              The text area element is used to add a text area to a form. It is
+              bigger than a normal input and ment for typing in paragraphs of
+              text.
+            </dd>
+            <dt>LABEL</dt>
+            <dd>
+              The label element is used to add a title/label to an input. Use
+              the ID attribute of both the input and label to link them
+              together.
+            </dd>
+            <dt>HR</dt>
+            <dd>
+              The hr element is most often used to add a thematic break in a
+              html page. It looks like this:
+              <hr />
+              Wow! Cool right?
+            </dd>
+            <dt>P</dt>
+            <dd>
+              The P element is used to add a paragraph of text to a html page.
+            </dd>
+            <dt>S</dt>
+            <dd>
+              The s element defines text that is no longer accurate or relevant.
+              The text inside of it will be displayed with a line through it.
+            </dd>
+            <dt>SEARCH</dt>
+            <dd>
+              The search element usually contains elements used for searching or
+              filtering the content of the page
+            </dd>
+            <dt>SECTION</dt>
+            <dd>
+              The section element defines a section of content in a html
+              document.
+            </dd>
+            <dt>SELECT</dt>
+            <dd>
+              The select element is used to add a dropdown menu with several
+              options to a html document. Add OPTION elements inside of it to
+              add options for the user to select. The select element and option
+              element has several usefull attributes that can be added to the to
+              change their behaviour.
+            </dd>
+            <dt>OPTGROUP</dt>
+            <dd>
+              The optgroup element is used to group options in a select menu
+              together
+            </dd>
+            <dt>OPTION</dt>
+            <dd>
+              The option element is used to add an option to a select menu.
+              Usefull attributes include: disabled, selected
+            </dd>
+            <dt>SMALL</dt>
+            <dd>
+              The small element defines <small>smaller</small> text in a html
+              document. It is probably better to style text with css instead of
+              this.
+            </dd>
+            <dt>SPAN</dt>
+            <dd>
+              The span element is used to mark up part of a text or part of a
+              document. Use the style attribute to set the style for the
+              highlighted text. Like <span style="color: aqua">this!</span>
+            </dd>
+            <dt>STRONG</dt>
+            <dd>
+              The strong element is usually used to define text with a strong
+              importance. The content inside is usually displayed as bold text.
+            </dd>
+            <dt>SUB</dt>
+            <dd>
+              The sub element is used to add subscript text to a html document.
+              subscript text appears half a character below the normal text.
+              <sub>Can be used for chemical formulas.</sub>
+            </dd>
+            <dt>SUP</dt>
+            <dd>
+              The sup element can be used to define superscript text.
+              <sup>
+                Superscript text is displayed half a characted above normal
+                text.
+              </sup>
+            </dd>
+            <dt>DETAILS</dt>
+            <dd>
+              <details>
+                <summary>Click me!</summary>
+                <p>
+                  The Details element can be used to add an accordion style
+                  element to a html page. The Summary element is used to define
+                  the heading for it. Accordions are a bit better for styling.
+                  The details element doesn't need any JavaScript code to
+                  function though unlike common accordion elements.
+                </p>
+              </details>
+            </dd>
+            <dt>SUMMARY</dt>
+            <dd>
+              The summary heading is used to define the heading of details
+              elements.
+            </dd>
+          </dl>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>
