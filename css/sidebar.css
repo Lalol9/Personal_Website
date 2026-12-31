@@ -20,21 +20,18 @@ li {
 
 li:hover {
   background-color: var(--color-background-primary);
-  border-radius: var(--radius-xs);
+  border-radius: var(--radius-2xs);
   color: var(--color-background-secondary);
 }
 
 a {
   padding: var(--spacing-xs) 0.5rem;
   text-decoration: none;
-  color: var(--color-background-primary);
+  color: var(--color-text-primary);
   display: block;
 }
 
 a:hover {
-  /* background-color: var(--color-background-primary); */
-  /* padding: var(--spacing-sm); */
-  /* cursor: pointer; */
   border-radius: var(--radius-xs);
   color: var(--color-background-secondary);
 }

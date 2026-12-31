@@ -41,13 +41,24 @@
   --font-weight-bold: 800;
 
   /* Colors --------------------- */
-  --color-background-primary: black;
-  --color-background-secondary: crimson;
-  --color-background-tertiary: gray;
+  --color-background-primary: #095e71;
+  --color-background-secondary: #ffba08;
+  --color-background-tertiary: #011527;
 
   --color-text-primary: azure;
   --color-text-secondary: greenyellow;
   --color-text-tertiary: black;
 
   --color-hover: burlywood;
+
+  /* Colors for cheatsheet--------------------- */
+  --color-cs-background-primary: black;
+  --color-cs-background-secondary: crimson;
+  --color-cs-background-tertiary: gray;
+
+  --color-cs-text-primary: azure;
+  --color-cs-text-secondary: greenyellow;
+  --color-cs-text-tertiary: black;
+
+  --color-cs-hover: burlywood;
 }
