@@ -30,8 +30,10 @@
 
 .card__text {
   font-size: var(--font-size-md);
+}
+
+.dennir-description {
   line-height: var(--spacing-lg);
-  display: inline;
 
   background-color: var(--color-background-tertiary);
   border-radius: var(--radius-sm);
